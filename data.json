@@ -1,0 +1,37 @@
+{
+    "productos":[
+        {
+            "id": 1,
+            "nombre": "Camisa Azul",
+            "precio": 29.99,
+            "categoria": "Ropa",
+            "stock": 50
+        },
+        {
+            "id": 2,
+            "nombre": "Pantalones",
+            "precio": 49.99,
+            "categoria": "Ropa",
+            "stock": 30
+        },
+        {
+            "id": 3,
+            "nombre": "Zapatos Deportivos",
+            "precio": 89.99,
+            "categoria": "Calzado",
+            "stock": 20
+        },
+        {
+            "id": 4,
+            "nombre": "Reloj de Pulsera",
+            "precio": 199.99,
+            "categoria": "Accesorios",
+            "stock": 15
+        },
+        {
+            "nombre":"Juan",
+            "edad":30,
+            "profesion":"Ingeniero"
+        }
+    ]
+}
